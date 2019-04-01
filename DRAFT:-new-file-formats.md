@@ -12,6 +12,7 @@ Need to log the input information including the priors
 
 ## Observed Catalog
 Specify the names of the columns and units.
+How are the filter names specified?  Probably should adopt the long form throughout the BEAST (e.g., 'HST_WFC3_F475W' instead of the short form of 'F475W' given the ambiguity between WFC3 and ACS, for example).
 
 ## Artificial Star Test Inputs/Outputs
 Specify the names of the column and units.
